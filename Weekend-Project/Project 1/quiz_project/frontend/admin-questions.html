@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Question bank | QuizDesk</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314213d'/><circle cx='16' cy='16' r='7' fill='%23e9a100'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body data-role="admin" data-menu>
+<main class="page">
+  <header class="page-head">
+    <div><h1>Question bank</h1><p>Write, edit and filter questions.</p></div>
+  </header>
+  <section>
+    <h2 id="form-title">Add a question</h2>
+    <form id="form" class="grid">
+      <label>Subject<select id="subject_id" required></select></label>
+      <label class="full">Question<textarea id="question" rows="3" required></textarea></label>
+      <label class="full">Question type<select id="question_type">
+        <option value="single">Multiple choice: one correct answer</option>
+        <option value="multiple">Multiple choice: more than one correct answer</option>
+        <option value="truefalse">True / False</option>
+      </select></label>
+      <div class="full">
+        <p id="options-hint" class="hint"></p>
+        <div id="options"></div>
+        <button id="add-option" type="button">+ Add option</button>
+      </div>
+      <label>Marks<input id="marks" type="number" min="1" value="1" required></label>
+      <label>Difficulty<select id="difficulty" required><option>Easy</option><option>Medium</option><option>Hard</option></select></label>
+      <div class="actions"><button>Save question</button><button id="cancel" type="button" class="quiet" hidden>Cancel edit</button></div>
+    </form>
+  </section>
+  <section>
+    <h2>All questions</h2>
+    <div class="toolbar">
+      <label>Search<input id="search" type="search" placeholder="Words in the question"></label>
+      <label>Subject<select id="filter_subject"></select></label>
+      <label>Difficulty<select id="filter_difficulty"><option value="">All levels</option><option>Easy</option><option>Medium</option><option>Hard</option></select></label>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th>ID</th><th>Question</th><th>Subject</th><th>Type</th><th>Answer</th><th>Marks</th><th>Level</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+</main>
+<script src="api.js"></script>
+<script src="question-form.js"></script>
+<script src="admin-questions.js"></script>
+</body>
+</html>

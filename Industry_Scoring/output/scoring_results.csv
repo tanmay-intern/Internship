@@ -1,0 +1,13 @@
+business_name,industry,product_service,score,lead_assessment,lead_priority
+Coastal Vehicle Rentals,Rental,Service,100,PASS,High-Priority Lead
+Greenfield Agro Machines,Manufacturing,Product,100,PASS,High-Priority Lead
+SwiftRoute Cargo,Logistics,Service,100,PASS,High-Priority Lead
+PixelCraft Software,IT,Product,80,PASS,Priority Lead
+CloudBridge IT Solutions,IT,Service,90,PASS,High-Priority Lead
+BrightPath Learning Centre,Education,Service,100,PASS,High-Priority Lead
+Harbor Equipment Hire,Rental,Service,80,PASS,Priority Lead
+Nova Components Factory,Manufacturing,Product,90,PASS,High-Priority Lead
+Everyday Retail Mart,Retail,Product,100,PASS,High-Priority Lead
+BluePebble Consulting,Unknown,Unknown,0,FAIL,Unmatched Business
+MetroLink Distribution,Logistics,Service,80,PASS,Priority Lead
+SkillSpring Academy,Education,Service,80,PASS,Priority Lead

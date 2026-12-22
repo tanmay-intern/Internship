@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results | QuizDesk</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314213d'/><circle cx='16' cy='16' r='7' fill='%23e9a100'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body data-role="admin" data-menu>
+<main class="page">
+  <header class="page-head">
+    <div><h1>Results</h1><p>Who took which quiz, and how they did.</p></div><div class="actions"><a class="button quiet" href="/api/admin/results.csv" download>Download CSV</a></div>
+  </header>
+  <section>
+    <div class="toolbar">
+      <label>Search<input id="search" type="search" placeholder="Student, email, quiz or subject"></label>
+      <label>Student<select id="student"></select></label>
+      <label>Quiz<select id="quiz"></select></label>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th>Student</th><th>Quiz</th><th>Subject</th><th>Marks</th><th>Score</th><th>Result</th><th>Date</th><th>Action</th></tr></thead><tbody id="results"></tbody></table></div>
+  </section>
+</main>
+<script src="api.js"></script>
+<script src="admin-results.js"></script>
+</body>
+</html>

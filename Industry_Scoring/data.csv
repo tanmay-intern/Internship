@@ -1,0 +1,9 @@
+business_name,industry_text,product_service,location,geography_matched,contact
+S.S.Mobiles,Retail,Products,Chiplun,No,9857642894
+OmSaiRestaurant,Restaurant,Services,Ratnagiri,Yes,Omsairestaurant@example.com
+Amazon_Distributer,,Services,Mumbai,No,Amazon@example.com
+S.P.M_School,Education,Services,,,9807953462
+Shree_Prasad,Hotel,Services,Goa,,9876543210
+City Electronics,Retail electronics shop,Both,"Panjim, Goa",Yes,
+Greenfield Agro Machines,Manufacturing agricultural machines,Product,Pune,Yes,info@example.com
+BrightPath Learning Centre,Education and training,Service,Mumbai,No,

@@ -1,0 +1,17 @@
+# Olive green and coffee brown theme
+[theme]
+base = "light"
+primaryColor = "#556b2f"
+backgroundColor = "#fbf7f0"
+secondaryBackgroundColor = "#f0e8da"
+textColor = "#3e2c1f"
+borderColor = "#c9b79c"
+linkColor = "#8b5a2b"
+baseRadius = "medium"
+
+[theme.sidebar]
+backgroundColor = "#3f4f2f"
+secondaryBackgroundColor = "#56683f"
+textColor = "#f7f1e3"
+primaryColor = "#d2a679"
+borderColor = "#8a9a6b"

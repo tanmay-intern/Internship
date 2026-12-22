@@ -1,0 +1,6 @@
+name,country,city,industry,source_ref
+ABC Technologies,India,Mumbai,IT,manual_001
+Global Traders,India,Delhi,Trading,manual_002
+Sunrise Foods,India,Pune,Food Processing,manual_003
+Tech Solutions,India,Bangalore,Software,manual_004
+,India,Goa,Manufacturing,manual_005

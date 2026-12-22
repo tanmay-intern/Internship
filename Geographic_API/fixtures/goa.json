@@ -1,0 +1,24 @@
+
+{
+  "city": "Goa",
+  "fixture": "B",
+  "source": "synthetic_fixture",
+  "records": [
+    {
+      "source_id": "fixture:goa:001",
+      "name": "Goa Fixture Restaurant 1",
+      "category": "restaurant",
+      "latitude": 15.4909,
+      "longitude": 73.8278,
+      "attribution": "Synthetic demonstration data"
+    },
+    {
+      "source_id": "fixture:goa:002",
+      "name": "Goa Fixture Restaurant 2",
+      "category": "restaurant",
+      "latitude": 15.2993,
+      "longitude": 74.1240,
+      "attribution": "Synthetic demonstration data"
+    }
+  ]
+}

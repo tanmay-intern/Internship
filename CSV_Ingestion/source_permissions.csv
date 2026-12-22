@@ -1,0 +1,5 @@
+provider,purpose,terms_url,access,storage,export,attribution,decision,approver
+Google Places,Place information lookup,https://developers.google.com/maps/documentation/places/web-service/policies,Not approved,Not approved,Not approved,Required as applicable,DISABLED,Pending
+LinkedIn,Professional data integration,https://learn.microsoft.com/en-us/linkedin/,Not approved,Not approved,Not approved,As per applicable terms,DISABLED,Pending
+IndiaMART,Seller inquiry integration,https://seller.indiamart.com/,Not approved,Not approved,Not approved,As per applicable terms,DISABLED,Pending
+Manual CSV,Import user-provided CSV data,Internal source documentation,Approved for test fixtures,Local test processing only,Not approved for external distribution,Record source_ref,ENABLED,Project owner

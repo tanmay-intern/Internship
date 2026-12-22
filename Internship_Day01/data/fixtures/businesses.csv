@@ -1,0 +1,32 @@
+
+business_id,business_name,city,industry,email,website
+B001,Pune Smart Rentals,Pune,Rental,info.pune1@example.com,www.example.com
+B002,Pune Property Hub,Pune,Rental,info.pune2@example.com,www.example.com
+B003,TechNova Pune,Pune,Technology,contact.pune3@example.com,www.example.com
+B004,Digital Spark Pune,Pune,Technology,contact.pune4@example.com,www.example.com
+B005,HealthCare Plus Pune,Pune,Healthcare,info.pune5@example.com,www.example.com
+B006,Wellness Point Pune,Pune,Healthcare,info.pune6@example.com,www.example.com
+B007,LearnBridge Pune,Pune,Education,info.pune7@example.com,www.example.com
+B008,Future Minds Pune,Pune,Education,info.pune8@example.com,www.example.com
+B009,Grand Stay Pune,Pune,Hospitality,info.pune9@example.com,www.example.com
+B010,Urban Taste Pune,Pune,Hospitality,info.pune10@example.com,www.example.com
+B011,Goa Rental Connect,Goa,Rental,info.goa1@example.com,www.example.com
+B012,Coastal Property Goa,Goa,Rental,info.goa2@example.com,www.example.com
+B013,Goa TechWorks,Goa,Technology,contact.goa3@example.com,www.example.com
+B014,Coastal Digital Goa,Goa,Technology,contact.goa4@example.com,www.example.com
+B015,Goa Health Centre,Goa,Healthcare,info.goa5@example.com,www.example.com
+B016,WellLife Goa,Goa,Healthcare,info.goa6@example.com,www.example.com
+B017,Knowledge Tree Goa,Goa,Education,info.goa7@example.com,www.example.com
+B018,Goa Learning Hub,Goa,Education,info.goa8@example.com,www.example.com
+B019,Seaside Hospitality Goa,Goa,Hospitality,info.goa9@example.com,www.example.com
+B020,Ocean View Stays,Goa,Hospitality,info.goa10@example.com,www.example.com
+B021,Mumbai Rental Solutions,Mumbai,Rental,info.mumbai1@example.com,www.example.com
+B022,Metro Property Mumbai,Mumbai,Rental,info.mumbai2@example.com,www.example.com
+B023,Mumbai Code Labs,Mumbai,Technology,contact.mumbai3@example.com,www.example.com
+B024,NextGen Tech Mumbai,Mumbai,Technology,contact.mumbai4@example.com,www.example.com
+B025,CityCare Mumbai,Mumbai,Healthcare,info.mumbai5@example.com,www.example.com
+B026,Healthy Life Mumbai,Mumbai,Healthcare,info.mumbai6@example.com,www.example.com
+B027,Excel Learning Mumbai,Mumbai,Education,info.mumbai7@example.com,www.example.com
+B028,Smart Education Mumbai,Mumbai,Education,info.mumbai8@example.com,www.example.com
+B029,Metro Grand Hotel,Mumbai,Hospitality,info.mumbai9@example.com,www.example.com
+B030,Mumbai Food Lounge,Mumbai,Hospitality,info.mumbai10@example.com,www.example.com

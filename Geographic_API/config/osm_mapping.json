@@ -1,0 +1,33 @@
+
+{
+  "cities": {
+    "Pune": {
+      "bbox": [18.40, 73.70, 18.65, 74.00]
+    },
+    "Goa": {
+      "bbox": [14.90, 73.68, 15.80, 74.25]
+    }
+  },
+  "categories": {
+    "restaurant": {
+      "key": "amenity",
+      "value": "restaurant"
+    },
+    "hospital": {
+      "key": "amenity",
+      "value": "hospital"
+    },
+    "school": {
+      "key": "amenity",
+      "value": "school"
+    },
+    "hotel": {
+      "key": "tourism",
+      "value": "hotel"
+    },
+    "cafe": {
+      "key": "amenity",
+      "value": "cafe"
+    }
+  }
+}

@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoDiscover | Geographic API</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">G</div>
+                <div>
+                    <h2>GeoDiscover</h2>
+                    <span>GEOGRAPHIC DATA</span>
+                </div>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <a href="#" class="nav-link active">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="#search-section" class="nav-link">
+                <span>⌕</span> Explore Data
+            </a>
+
+            <a href="#results-section" class="nav-link">
+                <span>▤</span> Search Results
+            </a>
+
+            <div class="sidebar-bottom">
+                <div class="api-status">
+                    <span class="status-dot"></span>
+                    <div>
+                        <strong>API Discovery</strong>
+                        <small>Project workspace</small>
+                    </div>
+                </div>
+                <p>Powered by OpenStreetMap</p>
+            </div>
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <div class="topbar">
+                <div>
+                    <p class="breadcrumb">Workspace / Dashboard</p>
+                    <h2>Geographic Explorer</h2>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="live-label">
+                        <span class="status-dot"></span>
+                        Data Discovery
+                    </span>
+                    <div class="profile">GD</div>
+                </div>
+            </div>
+
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome">
+                <div class="welcome-text">
+                    <span class="eyebrow">LOCATION INTELLIGENCE PLATFORM</span>
+                    <h1>Explore the world of <span>geographic data.</span></h1>
+                    <p>
+                        Discover restaurants, hospitals, schools, hotels and cafes across India using OpenStreetMap geographic data.
+                    </p>
+
+                    <a href="#search-section" class="explore-button">
+                        Start Exploring <span>→</span>
+                    </a>
+                </div>
+
+                <div class="globe-art" aria-hidden="true">
+                    <div class="globe">🌍</div>
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <span class="float-icon pin">📍</span>
+                    <span class="float-icon chart">📊</span>
+                </div>
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">⌖</div>
+                    <div>
+                        <p>Available Cities</p>
+                        <h2>India</h2>
+                        <small>Any city, district or locality</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">▦</div>
+                    <div>
+                        <p>Data Categories</p>
+                        <h2>05</h2>
+                        <small>Explore different places</small>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">⇄</div>
+                    <div>
+                        <p>Data Sources</p>
+                        <h2>02</h2>
+                        <small>Fixture and Live API</small>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- SEARCH SECTION -->
+            <section class="search-card" id="search-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-tag">DATA EXPLORER</span>
+                        <h2>Find Geographic Information</h2>
+                        <p>Choose a location anywhere in India and discover nearby places.</p>
+                    </div>
+                    <div class="search-decoration">⌕</div>
+                </div>
+
+                <form id="searchForm">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="city">CITY / DISTRICT / LOCALITY</label>
+                            <input type="text" id="city" value="Pune" placeholder="e.g. Mumbai, Panaji, Jaipur" required>
+                            <small class="field-hint">Search anywhere in India. Use Live Mode for locations beyond Pune and Goa.</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">SELECT CATEGORY</label>
+                            <select id="category" required>
+                                <option value="restaurant">🍽 Restaurant</option>
+                                <option value="hospital">🏥 Hospital</option>
+                                <option value="school">🎓 School</option>
+                                <option value="hotel">🏨 Hotel</option>
+                                <option value="cafe">☕ Cafe</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" id="dietaryGroup">
+                            <label for="dietaryPreference">FOOD PREFERENCE</label>
+                            <select id="dietaryPreference">
+                                <option value="any">Any / No filter</option>
+                                <option value="vegetarian">Vegetarian</option>
+                                <option value="non_vegetarian">Non-vegetarian</option>
+                            </select>
+                            <small class="field-hint">Uses explicit OpenStreetMap dietary tags when available.</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="limit">RECORD LIMIT</label>
+                            <input
+                                type="number"
+                                id="limit"
+                                min="1"
+                                max="100"
+                                value="5"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mode">DATA SOURCE</label>
+                            <select id="mode" required>
+                                <option value="fixture">Fixture Mode</option>
+                                <option value="live">Live OpenStreetMap API</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-footer">
+                        <p>◎ Select your preferences to discover places.</p>
+
+                        <div class="button-group">
+                            <button type="reset" class="clear-button">
+                                Clear
+                            </button>
+
+                            <button type="submit" class="search-button" id="searchButton">
+                                <span>Search Data</span>
+                                <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </form>
+
+            </section>
+
+
+            <!-- RESULTS SECTION -->
+            <section class="results-card" id="results-section">
+
+                <div class="results-heading">
+                    <div>
+                        <span class="section-tag">DISCOVERY OUTPUT</span>
+                        <h2>Search Results</h2>
+                        <p>Click any result row to open its exact location on the interactive map.</p>
+                    </div>
+
+                    <div class="result-count" id="resultCount">
+                        0 Records
+                    </div>
+                </div>
+
+                <div id="status" class="status-message" role="status">
+                    Ready to explore. Select your search preferences above.
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>PLACE NAME</th>
+                                <th>CATEGORY</th>
+                                <th>SOURCE ID</th>
+                                <th>LATITUDE</th>
+                                <th>LONGITUDE</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="resultBody">
+                            <tr>
+                                <td colspan="5" class="empty-state">
+                                    <span>🌐</span>
+                                    <strong>No data available yet</strong>
+                                    <p>Your discovered locations will appear here.</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- MAP: shown after the user selects a result -->
+                <section id="mapPanel" class="map-panel" hidden aria-live="polite">
+                    <div class="map-panel-heading">
+                        <div>
+                            <span class="section-tag">LOCATION VIEW</span>
+                            <h3 id="mapPlaceName">Selected location</h3>
+                            <p id="mapCoordinates">Select a result to view its location.</p>
+                        </div>
+                        <div class="map-actions">
+                            <a id="directionsLink" class="map-directions-button" href="#" target="_blank" rel="noopener">Open directions ↗</a>
+                            <button type="button" id="closeMapButton" class="map-close-button">Close map ✕</button>
+                        </div>
+                    </div>
+                    <div id="locationMap" role="application" aria-label="Map showing the selected place"></div>
+                    <p class="map-attribution">Map tiles © OpenStreetMap contributors</p>
+                </section>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer>
+                <p>GeoDiscover © 2026 | Geographic API Discovery Project</p>
+                <p>Map data attribution: OpenStreetMap contributors</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- Leaflet map library -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const searchForm = document.getElementById("searchForm");
+        const statusBox = document.getElementById("status");
+        const resultBody = document.getElementById("resultBody");
+        const resultCount = document.getElementById("resultCount");
+        const searchButton = document.getElementById("searchButton");
+        const mapPanel = document.getElementById("mapPanel");
+        const mapPlaceName = document.getElementById("mapPlaceName");
+        const mapCoordinates = document.getElementById("mapCoordinates");
+        const closeMapButton = document.getElementById("closeMapButton");
+        const directionsLink = document.getElementById("directionsLink");
+        const categorySelect = document.getElementById("category");
+        const dietaryGroup = document.getElementById("dietaryGroup");
+        let locationMap = null;
+        let locationMarker = null;
+
+        function showLocationOnMap(record) {
+            const latitude = Number(record.latitude);
+            const longitude = Number(record.longitude);
+
+            if (!Number.isFinite(latitude) || !Number.isFinite(longitude) ||
+                latitude < -90 || latitude > 90 || longitude < -180 || longitude > 180) {
+                statusBox.textContent = "This result does not contain valid coordinates, so its map cannot be displayed.";
+                statusBox.className = "status-message error";
+                return;
+            }
+
+            mapPanel.hidden = false;
+            mapPlaceName.textContent = record.name || "Selected location";
+            mapCoordinates.textContent = `Latitude: ${latitude.toFixed(6)} · Longitude: ${longitude.toFixed(6)}`;
+            directionsLink.href = `https://www.google.com/maps/dir/?api=1&destination=${latitude},${longitude}`;
+
+            if (!locationMap) {
+                locationMap = L.map("locationMap");
+                L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+                    maxZoom: 19,
+                    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>'
+                }).addTo(locationMap);
+            }
+
+            locationMap.setView([latitude, longitude], 16);
+
+            if (locationMarker) {
+                locationMap.removeLayer(locationMarker);
+            }
+
+            locationMarker = L.marker([latitude, longitude]).addTo(locationMap);
+            const popupContent = document.createElement("strong");
+            popupContent.textContent = record.name || "Selected location";
+            locationMarker.bindPopup(popupContent).openPopup();
+
+            // Leaflet needs this after its initially hidden container becomes visible.
+            window.setTimeout(() => locationMap.invalidateSize(), 100);
+            mapPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        closeMapButton.addEventListener("click", () => {
+            mapPanel.hidden = true;
+        });
+
+        searchForm.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            const city = document.getElementById("city").value.trim();
+            const category = document.getElementById("category").value;
+            const limit = Number(document.getElementById("limit").value);
+            const mode = document.getElementById("mode").value;
+            const dietaryPreference = document.getElementById("dietaryPreference").value;
+
+            if (!city) {
+                statusBox.textContent = "Enter an Indian city, district, or locality.";
+                statusBox.className = "status-message error";
+                return;
+            }
+
+            if (!Number.isInteger(limit) || limit <= 0 || limit > 100) {
+                statusBox.textContent =
+                    "Please enter a record limit between 1 and 100.";
+                statusBox.className = "status-message error";
+                return;
+            }
+
+            statusBox.textContent = `Searching for ${category} locations in ${city}, India...`;
+            statusBox.className = "status-message loading";
+
+            resultBody.innerHTML = "";
+            mapPanel.hidden = true;
+            resultCount.textContent = "Searching...";
+            searchButton.disabled = true;
+            searchButton.querySelector("span").textContent = "Searching...";
+
+            try {
+
+                const response = await fetch(
+                    "/api/discover",
+                    {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify({
+                            location: city,
+                            category: category,
+                            limit: limit,
+                            mode: mode,
+                            dietary_preference: dietaryPreference
+                        })
+                    }
+                );
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.error || "Unable to fetch records.");
+                }
+
+                const records = data.records || [];
+
+                if (records.length === 0) {
+
+                    showEmptyState("No records found for your selection.");
+
+                } else {
+
+                    records.forEach(record => {
+
+                        const row = document.createElement("tr");
+                        row.className = "result-row";
+                        row.tabIndex = 0;
+                        row.setAttribute("role", "button");
+                        row.setAttribute("aria-label", `Show ${record.name || "selected place"} on map`);
+                        row.addEventListener("click", () => showLocationOnMap(record));
+                        row.addEventListener("keydown", event => {
+                            if (event.key === "Enter" || event.key === " ") {
+                                event.preventDefault();
+                                showLocationOnMap(record);
+                            }
+                        });
+
+                        const values = [
+                            record.name || "Unknown",
+                            record.category || "Unknown",
+                            record.source_id || "N/A",
+                            record.latitude ?? "N/A",
+                            record.longitude ?? "N/A"
+                        ];
+
+                        values.forEach((value, index) => {
+
+                            const cell = document.createElement("td");
+                            cell.textContent = value;
+
+                            if (index === 0) {
+                                cell.className = "place-name";
+                            }
+
+                            row.appendChild(cell);
+
+                        });
+
+                        resultBody.appendChild(row);
+
+                    });
+
+                }
+
+                resultCount.textContent = records.length + " Records";
+
+                statusBox.textContent =
+                    "Search completed successfully! Found " +
+                    records.length + " records.";
+
+                statusBox.className = "status-message success";
+
+            } catch (error) {
+
+                showEmptyState("No results available.");
+
+                statusBox.textContent =
+                    "Error: " + error.message +
+                    " Check that the Python backend is running.";
+
+                statusBox.className = "status-message error";
+
+                resultCount.textContent = "0 Records";
+
+            } finally {
+
+                searchButton.disabled = false;
+                searchButton.querySelector("span").textContent = "Search Data";
+
+            }
+
+        });
+
+
+        function showEmptyState(message) {
+
+            const row = document.createElement("tr");
+            const cell = document.createElement("td");
+
+            cell.colSpan = 5;
+            cell.className = "empty-state";
+
+            const title = document.createElement("strong");
+            title.textContent = message;
+
+            cell.appendChild(title);
+            row.appendChild(cell);
+
+            resultBody.replaceChildren(row);
+
+        }
+
+
+        function updateDietaryVisibility() {
+            const supportsDietaryFilter = ["restaurant", "cafe"].includes(categorySelect.value);
+            dietaryGroup.hidden = !supportsDietaryFilter;
+            if (!supportsDietaryFilter) document.getElementById("dietaryPreference").value = "any";
+        }
+        categorySelect.addEventListener("change", updateDietaryVisibility);
+        updateDietaryVisibility();
+
+        searchForm.addEventListener("reset", function() {
+            window.setTimeout(updateDietaryVisibility, 0);
+
+            mapPanel.hidden = true;
+            statusBox.textContent =
+                "Ready to explore. Select your search preferences above.";
+
+            statusBox.className = "status-message";
+
+            resultCount.textContent = "0 Records";
+
+            showEmptyState("Your discovered locations will appear here.");
+
+        });
+
+    </script>
+
+</body>
+</html>

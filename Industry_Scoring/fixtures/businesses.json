@@ -1,0 +1,87 @@
+
+[
+  {
+    "business_name": "Coastal Vehicle Rentals",
+    "industry_text": "vehicle rental and equipment hire",
+    "product_service": "Service",
+    "geography_matched": true,
+    "contact": "hello@coastalrentals.example"
+  },
+  {
+    "business_name": "Greenfield Agro Machines",
+    "industry_text": "agricultural machinery manufacturing and production",
+    "product_service": "Product",
+    "geography_matched": true,
+    "contact": "sales@greenfieldmachines.example"
+  },
+  {
+    "business_name": "SwiftRoute Cargo",
+    "industry_text": "freight transport, logistics and warehousing",
+    "product_service": "Service",
+    "geography_matched": true,
+    "contact": "support@swiftroute.example"
+  },
+  {
+    "business_name": "PixelCraft Software",
+    "industry_text": "IT software development and technology",
+    "product_service": "Product",
+    "geography_matched": false,
+    "contact": "contact@pixelcraft.example"
+  },
+  {
+    "business_name": "CloudBridge IT Solutions",
+    "industry_text": "information technology services and computer support",
+    "product_service": "Service",
+    "geography_matched": true,
+    "contact": ""
+  },
+  {
+    "business_name": "BrightPath Learning Centre",
+    "industry_text": "education, professional training and e-learning",
+    "product_service": "Service",
+    "geography_matched": true,
+    "contact": "admissions@brightpath.example"
+  },
+  {
+    "business_name": "Harbor Equipment Hire",
+    "industry_text": "construction equipment rental",
+    "product_service": "Service",
+    "geography_matched": false,
+    "contact": "bookings@harborhire.example"
+  },
+  {
+    "business_name": "Nova Components Factory",
+    "industry_text": "industrial manufacturing of electronic components",
+    "product_service": "Product",
+    "geography_matched": true,
+    "contact": ""
+  },
+  {
+    "business_name": "Everyday Retail Mart",
+    "industry_text": "general retail and neighborhood shop",
+    "product_service": "Product",
+    "geography_matched": true,
+    "contact": "manager@everydaymart.example"
+  },
+  {
+    "business_name": "BluePebble Consulting",
+    "industry_text": "business consulting and management advisory",
+    "product_service": "Service",
+    "geography_matched": false,
+    "contact": ""
+  },
+  {
+    "business_name": "MetroLink Distribution",
+    "industry_text": "supply chain logistics and distribution",
+    "product_service": "Service",
+    "geography_matched": false,
+    "contact": "ops@metrolink.example"
+  },
+  {
+    "business_name": "SkillSpring Academy",
+    "industry_text": "education and vocational training",
+    "product_service": "Service",
+    "geography_matched": false,
+    "contact": "info@skillspring.example"
+  }
+]

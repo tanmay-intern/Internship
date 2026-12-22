@@ -1,0 +1,32 @@
+[
+  {
+    "business_name": "Pune Tech Solutions",
+    "city": "Pune",
+    "country": "India",
+    "industry": "Technology",
+    "description": "Software development and IT consulting services",
+    "source": "Fixture",
+    "latitude": 18.5204,
+    "longitude": 73.8567
+  },
+  {
+    "business_name": "Digital Innovation Hub",
+    "city": "Pune",
+    "country": "India",
+    "industry": "Technology",
+    "description": "Web development and digital transformation services",
+    "source": "Fixture",
+    "latitude": 18.559,
+    "longitude": 73.7868
+  },
+  {
+    "business_name": "CloudWorks Technologies",
+    "city": "Pune",
+    "country": "India",
+    "industry": "Technology",
+    "description": "Cloud computing and technology consulting",
+    "source": "Fixture",
+    "latitude": 18.5089,
+    "longitude": 73.9259
+  }
+]

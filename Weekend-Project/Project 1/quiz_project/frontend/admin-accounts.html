@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admins | QuizDesk</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314213d'/><circle cx='16' cy='16' r='7' fill='%23e9a100'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body data-role="admin" data-menu>
+<main class="page">
+  <header class="page-head">
+    <div><h1>Admins</h1><p>Manage admin accounts.</p></div>
+  </header>
+  <section>
+    <p>To delete an admin, first type the admin special password.</p>
+    <div class="toolbar"><label>Admin special password<input id="admin_code" type="password" autocomplete="off" required></label></div>
+    <div class="table-wrap"><table><thead><tr><th>Username</th><th>Action</th></tr></thead><tbody id="admins"></tbody></table></div>
+  </section>
+</main>
+<script src="api.js"></script>
+<script src="admin-accounts.js"></script>
+</body>
+</html>
